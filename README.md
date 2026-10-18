@@ -15,7 +15,7 @@ Developer · Student · Kolkata, India
       <h2>About me</h2>
       <p>Computer Science & Engeneering student at <strong>Techno International, Newtown</strong>.</p>
       <p>A builder here! Passionate about building software, math utilities, and interactive simulations.</p>
-      <h3>🛠️ Previous Projects</h3>
+      <h3> Projects </h3>
       <ul>
         <li><strong><a href="https://github.com/Kalpajit0406/math-app-backend">math-app-backend</a></strong>: Backend services for math app.</li>
         <li><strong><a href="https://github.com/Kalpajit0406/MathswithSD">MathswithSD</a></strong>: Interactive math platform.</li>
