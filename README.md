@@ -22,7 +22,8 @@ Developer · Student · Kolkata, India
         <li><strong><a href="https://github.com/Kalpajit0406/Mathswithsd_admin">Mathswithsd_admin</a></strong>: Admin app for math platform.</li>
         <li><strong><a href="https://github.com/Kalpajit0406/Simulation_main-main">Simulation_main-main</a></strong>: Physics and mathematics simulation project.</li>
         <li><strong><a href="https://github.com/Kalpajit0406/steller-challenge">steller-challenge</a></strong>: Stellar challenge submission.</li>
-        <li><strong><a href="https://github.com/Kalpajit0406/steller-challeng](https://github.com/Kalpajit0406/HvEfi">HvEfi</a></strong>: Intel VT-x Type-1 EFI DXE hypervisor — VMX, EPT, VMCALL-based communication.</li>
+        <li><strong><a href="https://github.com/Kalpajit0406/HvEfi">HvEfi</a></strong>: Intel VT-x Type-1 EFI DXE hypervisor — VMX, EPT, VMCALL-based communication.</li>
+        <li><strong><a href="https://github.com/Kalpajit0406/IBVAP-App">IBVAP-Platform<a/></a>strong>: Intelligent Video Analytics Platform (Flutter Based)</li>
       </ul>
       <h3>📬 Contact me</h3>
       <ul>
