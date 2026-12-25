@@ -4,35 +4,49 @@
 
 <h1 align="center">Kalpajit Bepary</h1>
 <p align="center">
-Developer · Student · Kolkata, India
+  Developer · Student · Kolkata, India
+</p>
+<p align="center">
+  Aeronautical engineering · Avionics · Simulation · Rust
 </p>
 
 ---
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <h2>About me</h2>
-      <p>Computer Science & Engeneering student at <strong>Techno International, Newtown</strong>.</p>
-      <p>A builder here! Passionate about building software, math utilities, and interactive simulations.</p>
-      <h3> Projects </h3>
-      <ul>
-        <li><strong><a href="https://github.com/Kalpajit0406/math-app-backend">math-app-backend</a></strong>: Backend services for math app.</li>
-        <li><strong><a href="https://github.com/Kalpajit0406/MathswithSD">MathswithSD</a></strong>: Interactive math platform.</li>
-        <li><strong><a href="https://github.com/Kalpajit0406/Mathswithsd_admin">Mathswithsd_admin</a></strong>: Admin app for math platform.</li>
-        <li><strong><a href="https://github.com/Kalpajit0406/Simulation_main-main">Simulation_main-main</a></strong>: Physics and mathematics simulation project.</li>
-        <li><strong><a href="https://github.com/Kalpajit0406/steller-challenge">steller-challenge</a></strong>: Stellar challenge submission.</li>
-        <li><strong><a href="https://github.com/Kalpajit0406/HvEfi">HvEfi</a></strong>: Intel VT-x Type-1 EFI DXE hypervisor — VMX, EPT, VMCALL-based communication.</li>
-        <li><strong><a href="https://github.com/Kalpajit0406/IBVAP-App">IBVAP-Platform<a/></a></a>strong>: Intelligent Video Analytics Platform (Flutter Based)</li>
-      </ul>
-      <h3>📬 Contact me</h3>
-      <ul>
-        <li>Gmail: <a href="mailto:kalpajitbepary@gmail.com">kalpajitbepary@gmail.com</a></li>
-        <li>GitHub: <a href="https://github.com/Kalpajit0406">@Kalpajit0406</a></li>
-      </ul>
-    </td>
-    <td width="45%" valign="top" align="center">
-      <img src="assets/video.gif" width="100%" alt="Spotlight Video">
-    </td>
-  </tr>
-</table>
+## About me
+
+Computer Science & Engineering student at **Techno International, Newtown**.
+
+A builder here! Passionate about building software, math utilities, and interactive simulations — especially aeronautical engineering, avionics, and simulation tools that run well on modest hardware. I work a lot in **Rust**.
+
+## Featured projects
+
+### [Blackbird](https://github.com/Vayu-Dynamics/Blackbird)
+Modular, agent-controlled CAD/CAE physics engine built with [Vayu Dynamics](https://github.com/Vayu-Dynamics) — a Rust kernel plus only the modules you need, designed to run on weak laptops. CAD, meshing, and FEA/CFD/aerodynamics solvers with agent-first CLI/MCP/GUI control.
+
+### [IBVAP-rs](https://github.com/Kalpajit0406/IBVAP-rs)
+Border-surveillance video analytics system rewritten in Rust — runtime backend and native client.
+
+### [Pink](https://github.com/Kalpajit0406/Pink) ⭐ 4
+A modern, fast, and beautiful file manager for Windows, built with Tauri.
+
+### [Blackbird-Website](https://github.com/Kalpajit0406/Blackbird-Website)
+Website for Blackbird.
+
+## More projects
+
+- **[HvEfi](https://github.com/Kalpajit0406/HvEfi)** — Intel VT-x Type-1 EFI DXE hypervisor: VMX, EPT, and VMCALL-based communication.
+- **[IBVAP-App](https://github.com/Kalpajit0406/IBVAP-App)** — Intelligent Video Analytics Platform (Flutter-based).
+- **[Simulation_main-main](https://github.com/Kalpajit0406/Simulation_main-main)** — Physics and mathematics simulation project.
+- **[steller-challenge](https://github.com/Kalpajit0406/steller-challenge)** — Stellar challenge submission.
+- **[MathswithSD](https://github.com/Kalpajit0406/MathswithSD)** — Interactive math platform.
+- **[math-app-backend](https://github.com/Kalpajit0406/math-app-backend)** — Backend services for the math app.
+- **[Mathswithsd_admin](https://github.com/Kalpajit0406/Mathswithsd_admin)** — Admin app for the math platform.
+
+<p align="center">
+  <img src="assets/video.gif" width="60%" alt="Spotlight video">
+</p>
+
+## 📬 Contact me
+
+- Gmail: [kalpajitbepary@gmail.com](mailto:kalpajitbepary@gmail.com)
+- GitHub: [@Kalpajit0406](https://github.com/Kalpajit0406)
