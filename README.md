@@ -21,12 +21,11 @@ A builder here! Passionate about building software, math utilities, and interact
 <tr>
 <td width="55%" valign="top">
 
-### 📌 Projects
+### Projects
 
 - **[Blackbird](https://github.com/Vayu-Dynamics/Blackbird)** — Modular, agent-controlled CAD/CAE physics engine (Rust kernel + mods) that runs on weak laptops.
 - **[IBVAP-rs](https://github.com/Kalpajit0406/IBVAP-rs)** — Border-surveillance video analytics system rewritten in Rust.
-- **[Pink](https://github.com/Kalpajit0406/Pink)** ⭐ 4 — A modern, fast, and beautiful file manager for Windows, built with Tauri.
-- **Blackbird-Website** — Website for Blackbird.
+- **[Pink](https://github.com/Kalpajit0406/Pink)** — A modern, fast, and beautiful file manager for Windows, built with Tauri.
 - **[HvEfi](https://github.com/Kalpajit0406/HvEfi)** — Intel VT-x Type-1 EFI DXE hypervisor: VMX, EPT, and VMCALL-based communication.
 - **[IBVAP-App](https://github.com/Kalpajit0406/IBVAP-App)** — Intelligent Video Analytics Platform (Flutter-based).
 - **[Simulation_main-main](https://github.com/Kalpajit0406/Simulation_main-main)** — Physics and mathematics simulation project.
@@ -38,7 +37,7 @@ A builder here! Passionate about building software, math utilities, and interact
 </td>
 <td width="45%" valign="top" align="center">
 
-### 🎥 Spotlight
+### Spotlight
 
 <img src="assets/video.gif" width="100%" alt="Spotlight video">
 
@@ -48,7 +47,7 @@ A builder here! Passionate about building software, math utilities, and interact
 
 ---
 
-## 📬 Contact me
+## Contact me
 
 - Gmail: [kalpajitbepary@gmail.com](mailto:kalpajitbepary@gmail.com)
 - GitHub: [@Kalpajit0406](https://github.com/Kalpajit0406)
